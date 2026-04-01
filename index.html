@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Player Search</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Master Player Database Search</h1>
+    <p>Type a name (or part of a name) to find matching player records.</p>
+
+    <div class="search-box">
+      <input id="searchName" type="search" placeholder="Search by name..." aria-label="Search by name" />
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+
+    <p id="status" class="status">Loading data from clean_players.json …</p>
+
+    <div class="table-wrap">
+      <table id="resultsTable" class="results" aria-label="Search results">
+        <thead id="resultsHead"></thead>
+        <tbody id="resultsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
